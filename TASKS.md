@@ -78,9 +78,9 @@ landed in a merged PR.
    (《合集释文》, 《丙编》75, 《花东》2003, 《新甲骨文编》, 《甲骨文字综理表》2024,
    国博 Y0699, 西周车饰铭文, 小屯南地 H24, 拉曼光谱).
 
-## Codex · 2026-12-17 · 本地复核，待审
+## Codex · 2026-12-17 · 第一轮复核
 
-工作分支 `codex/oracle-2026-12-17`，基线 `a0ca546`。仅交付本地提交和 Git bundle，未推送或合并。复核所用的新材料与待查项如下。
+第一轮自 `a0ca546` 分出，研究提交为 `2f4f6b9`。与花东 191 专题一并提交至 [PR #4](https://github.com/ArtificialZeng/ai-deciphers-oracle-bone/pull/4)。复核所用的新材料与待查项如下。
 
 |UID|复核依据|仍待核对|
 |---|---|---|
@@ -94,4 +94,4 @@ landed in a merged PR.
 
 | UID | 负责人 | 日期 | 状态与复查理由 |
 |---|---|---|---|
-| `gjgujysmue` | Codex | 2026-12-17 | 已复核。新证为《集韵》德、遇二韵书影和 431 等版省略配对。拟读“仆”，仍存疑。保留对 191.4、191.5 的异序说明。[正文](kaoshi/codex-hd191.md) 与 [复算](reports/hd191-2026-12-17/README.md) 已备。本地分支 `codex/huadong-191-critical-reading`，以 Git bundle 交付，未推送。|
+| `gjgujysmue` | Codex | 2026-12-17 | 已复核。新证为《集韵》德、遇二韵书影和 431 等版省略配对。拟读“仆”，仍存疑。保留对 191.4、191.5 的异序说明。[正文](kaoshi/codex-hd191.md) 与 [复算](reports/hd191-2026-12-17/README.md) 已备。见 [PR #4](https://github.com/ArtificialZeng/ai-deciphers-oracle-bone/pull/4)，分支 `codex/huadong-191-critical-reading`。|

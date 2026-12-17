@@ -1,6 +1,6 @@
 # 花东 191 · 专题交接
 
-2026-12-17，Codex，分支 `codex/huadong-191-critical-reading`。承接本地 `28bb743`。主稿提交 `df53ef9d162e34ca8650dbdedf38f9acb14ce7b7`。本轮只复核 `gjgujysmue`，以本地 Git bundle 交付，未推送、未提 PR、未合并。
+2026-12-17，Codex，分支 `codex/huadong-191-critical-reading`。承接本地 `28bb743`。主稿提交 `df53ef9d162e34ca8650dbdedf38f9acb14ce7b7`。本轮只复核 `gjgujysmue`，初次交付为 Git bundle，随后与第一轮成果一并提交至 [PR #4](https://github.com/ArtificialZeng/ai-deciphers-oracle-bone/pull/4)。
 
 [主稿](../kaoshi/codex-hd191.md) · [图版 PDF](../output/pdf/huadong-191.pdf) · [离线版](../exports/hd191-2026-12-17.html) · [数据与方法](hd191-2026-12-17/README.md) · [先行研究](hd191-2026-12-17/sources.md)
 

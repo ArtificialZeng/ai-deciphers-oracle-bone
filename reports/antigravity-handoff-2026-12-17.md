@@ -1,6 +1,6 @@
-# 2026-12-17　Codex 本地复核交接
+# 2026-12-17　Codex 第一轮复核交接
 
-本地分支 `codex/oracle-2026-12-17` 从 `a0ca546` 分出，研究提交为 `2f4f6b9`。交付方式为本机仓库和独立 Git bundle。未推送 GitHub，未开 PR，未改主分支。没有仍由本轮占用的字头。三项均为复核附记，原作者的结论和统计保留，新增成立数为零。
+本地分支 `codex/oracle-2026-12-17` 从 `a0ca546` 分出，研究提交为 `2f4f6b9`。初次交付为 Git bundle，随后与花东 191 专题一并推送至 `codex/huadong-191-critical-reading`，见 [PR #4](https://github.com/ArtificialZeng/ai-deciphers-oracle-bone/pull/4)。没有仍由本轮占用的字头。三项均为复核附记，原作者的结论和统计保留，新增成立数为零。
 
 ## 优先复查
 
