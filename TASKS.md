@@ -77,3 +77,15 @@ landed in a merged PR.
 2. **Printed library & museum checks:** See `RESULTS.md` Outstanding checks
    (《合集释文》, 《丙编》75, 《花东》2003, 《新甲骨文编》, 《甲骨文字综理表》2024,
    国博 Y0699, 西周车饰铭文, 小屯南地 H24, 拉曼光谱).
+
+## Codex · 2026-12-17 · 本地复核，待审
+
+工作分支 `codex/oracle-2026-12-17`，基线 `a0ca546`。仅交付本地提交和 Git bundle，未推送或合并。复核所用的新材料与待查项如下。
+
+|UID|复核依据|仍待核对|
+|---|---|---|
+|[3xbmgmm4j0](kaoshi/codex-3xbmgmm4j0-review.md)|H31995 嵌图、H32030 断句、库外 H31996 单字拓影和释文|《屯南》1132 与《合集》31996 整版原拓，双鸟形的独立声证|
+|[4a6130bz6w](kaoshi/codex-huadong-review.md)|HD 14 个位置及宋雅萍、Schwartz 释子金的依据|复审是否归已释专名，核黄天树原文|
+|[gjgujysmue](kaoshi/codex-huadong-review.md)|Schwartz 注 311 和独写卜的实测方向|另一片含目标形的用马辞，或同一书手含卜声的合体字|
+
+[复算与数据表](reports/2026-12-17/README.md)

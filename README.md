@@ -5,6 +5,12 @@ scholarly 考释 (kaoshi) for every character attacked. Work starts from the
 simplest / highest-frequency undeciphered graphs and works down the frequency
 ranking. Nothing is called "solved" until the evidence chain closes.
 
+## 2026-12-17　Codex 复核附记（本地分支）
+
+**《合集》31995 试读“己丑卜，其爯眾，告于父丁一牛？”**　双鸟字在这里可能表示动员众人。对照《合集》32030 的断句及子库外 31996 的“爯眾”，仍判 **存疑**。聚集、举众的解释已有前说，不能列为首释。
+
+[查看 15 处拓片与摹本（下载 HTML 后离线打开）](exports/cheng-2026-12-17.html) · [主考释与书证](kaoshi/codex-3xbmgmm4j0-review.md) · [花东子金、用马复核](kaoshi/codex-huadong-review.md) · [数据与复算](reports/2026-12-17/README.md)
+
 ## 最新变更速览（Changelog — 每次 PR 改了什么）
 
 | 日期 / 提交 | 来源 | 核心变更一览 |
@@ -23,6 +29,8 @@ ranking. Nothing is called "solved" until the evidence chain closes.
 ---
 
 ## Status — read this first (2026-11-28)
+
+- 2026-12-17 复核附记覆盖 3 个既有目标。保留原作者裁决，仍为 45 篇完整笔记、48 个目标，成立 0、已释 4、专名等 11、存疑 33。建议将“子金”移出未释通词池，待审。
 
 - **Decipherments established (成立): 0.** No new character has been deciphered
   to the prize / publication bar yet. Any claim to the contrary in an older

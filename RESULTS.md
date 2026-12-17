@@ -15,6 +15,16 @@ total; read the note. **成立: 0.**
 
 ---
 
+## 2026-12-17　Codex 分支复核，待审
+
+本次均为复核附记。原表与票数未改，三项均无首释主张。[复算说明与明细](reports/2026-12-17/README.md) · [可离线查看的图版](exports/cheng-2026-12-17.html)
+
+|标识|例 / 片|本次建议|核验要点|
+|---|---|---|---|
+|[3xbmgmm4j0](kaoshi/codex-3xbmgmm4j0-review.md)|5 / 3|存疑，13/20，双鸟形试读爯，义近举众|H32030 的断句由 H33033、H33241 参验。另有库外 H31996 正“爯眾”。于省吾、朱凤瀚等已有相关解释|
+|[4a6130bz6w](kaoshi/codex-huadong-review.md)|14 / 10|建议放弃作为新通词，移出未释池|对应已刊人名子金。HD218、379、492 和库外 HD55、247 对读|
+|[gjgujysmue](kaoshi/codex-huadong-review.md)|6 / 1|存疑，精确读法未定|HD191 对照独写卜 526 处。辨析躓、赴及仆倒的可能|
+
 ## A. Already deciphered, removed from the attack list (4)
 
 | Target | Tokens | Verdict & adjudication record | Note |
