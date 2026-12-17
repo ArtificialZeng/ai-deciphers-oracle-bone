@@ -1,0 +1,93 @@
+{
+  "bu": [
+    {
+      "offset_min": 0,
+      "arm_abs_gt": 0,
+      "plates": 118,
+      "n": 526,
+      "inward": 489
+    },
+    {
+      "offset_min": 0,
+      "arm_abs_gt": 0.07,
+      "plates": 116,
+      "n": 514,
+      "inward": 481
+    },
+    {
+      "offset_min": 0,
+      "arm_abs_gt": 0.12,
+      "plates": 115,
+      "n": 499,
+      "inward": 468
+    },
+    {
+      "offset_min": 0.03,
+      "arm_abs_gt": 0,
+      "plates": 118,
+      "n": 462,
+      "inward": 450
+    },
+    {
+      "offset_min": 0.03,
+      "arm_abs_gt": 0.07,
+      "plates": 116,
+      "n": 450,
+      "inward": 442
+    },
+    {
+      "offset_min": 0.03,
+      "arm_abs_gt": 0.12,
+      "plates": 114,
+      "n": 439,
+      "inward": 432
+    },
+    {
+      "offset_min": 0.05,
+      "arm_abs_gt": 0,
+      "plates": 113,
+      "n": 414,
+      "inward": 408
+    },
+    {
+      "offset_min": 0.05,
+      "arm_abs_gt": 0.07,
+      "plates": 111,
+      "n": 402,
+      "inward": 400
+    },
+    {
+      "offset_min": 0.05,
+      "arm_abs_gt": 0.12,
+      "plates": 108,
+      "n": 391,
+      "inward": 390
+    },
+    {
+      "offset_min": 0.08,
+      "arm_abs_gt": 0,
+      "plates": 101,
+      "n": 329,
+      "inward": 325
+    },
+    {
+      "offset_min": 0.08,
+      "arm_abs_gt": 0.07,
+      "plates": 99,
+      "n": 320,
+      "inward": 319
+    },
+    {
+      "offset_min": 0.08,
+      "arm_abs_gt": 0.12,
+      "plates": 97,
+      "n": 311,
+      "inward": 311
+    }
+  ],
+  "z_inward": 2,
+  "jin_preceding": {
+    "巳": 10,
+    "<F5710>": 4
+  }
+}

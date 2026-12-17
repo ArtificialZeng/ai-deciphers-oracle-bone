@@ -1,15 +1,50 @@
 # ai-deciphers-oracle-bone
 
+## 《花东》191「騩不□」的末字，试读为「仆」
+
+**两版问马的卜辞，连省去主语的位置都相同。** 《花东》431 问右马会不会死。与它对读，191 很可能也在问马的安危。表中的「□」代表同一个待释字。
+
+| 版号 | 明写主语 | 省去主语 |
+|---|---|---|
+| 《花东》191 | 騩不□ | 其□ |
+| 《花东》431 | 貞又（右）馬不死 | 其死 |
+
+> **戊卜，其日用，騩不〔仆〕？**<br>
+> 戊日占问，若白天用马，那匹浅黑马不会失足跌倒吧？
+
+[完整考释](kaoshi/codex-hd191.md) · [十二页 PDF](output/pdf/huadong-191.pdf) · [离线放大图与附表](exports/hd191-2026-12-17.html) · [前说与核查出处](reports/hd191-2026-12-17/sources.md) · [复算](reports/hd191-2026-12-17/README.md)
+
+**怎样检验这个解释？** 191 另有「騩其□」和「不□」，把明写和省去主语的正反问法补齐了。沿用钱唯真对 431 省略右马的分析，我们回查[《花东》英译本的 2,432 条编号行](reports/hd191-2026-12-17/book-index.tsv)，寻找同版异辞以「其 X」和「不 X」收尾的例子。放宽到可略去部分前辞、占辞和用否标记后，[共有 11 版配对](reports/hd191-2026-12-17/book-final-wide.tsv)。扣去 191 和两句都是否定的 36，余下 **6 版问生死，3 版问雨**。这支持把末字理解成马可能遭遇的事。
+
+**为什么试读「仆」？** Schwartz 已读「躓」，陈年福、谢晓娜写作「䟔」，读「赴」。[《集韵》入声「德」韵书影](https://dict.variants.moe.edu.tw/book_piece/026/1132161.png)把「踣、仆、䟔」列在同一条，说明「䟔」也有跌倒义。这个义项能把两家所说的字形与词义联系起来。但后世字书无法确定商代读音，现有六例也都出自同一版。
+
+**「仆」是拟读，仍列存疑，不主张首释。**
+
+![《花东》191 同字六例，上排为拓片，下排为摹本](kaoshi/images/hd191/six.png)
+
+*图源为 [KLOBIP / OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD/tree/4820d2f11a8f45f3347591fdcd5f6466706b0dce)，经裁切、缩放和标注，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名。*
+
+## 项目概况
+
 AI-assisted decipherment of undeciphered oracle bone script (甲骨文), with a full
 scholarly 考释 (kaoshi) for every character attacked. Work starts from the
 simplest / highest-frequency undeciphered graphs and works down the frequency
 ranking. Nothing is called "solved" until the evidence chain closes.
 
+本次复核保留原有判断。项目共 45 篇考释、48 个目标，其中成立 0、已释 4、放弃 11、存疑 33。
+
+## 2026-12-17　Codex 复核附记
+
+**《合集》31995 试读“己丑卜，其爯眾，告于父丁一牛？”**　双鸟字在这里可能表示动员众人。对照《合集》32030 的断句及子库外 31996 的“爯眾”，仍判 **存疑**。聚集、举众的解释已有前说，不能列为首释。
+
+[查看 15 处拓片与摹本（下载 HTML 后离线打开）](exports/cheng-2026-12-17.html) · [主考释与书证](kaoshi/codex-3xbmgmm4j0-review.md) · [花东子金、用马复核](kaoshi/codex-huadong-review.md) · [数据与复算](reports/2026-12-17/README.md)
+
 ## 最新变更速览（Changelog — 每次 PR 改了什么）
 
 | 日期 / 提交 | 来源 | 核心变更一览 |
 |---|---|---|
-| **2026-11-28 · PR #3（本分支）** | Gemini | ① **全量图文直观化升级 + Word（`.docx`）合集导出**：新增 **12 张本地 OBIMD 原摹本高清图版**（`kaoshi/images/` 现共 21 张），并将对应甲骨原字与摹本 PNG **顶置嵌入全部 9 篇 `kaoshi/gemini-*.md` 考释笔记正文字首（先看原字，再读考释）**；同步导出图文混排中文 Word 版 **`exports/ai-deciphers-oracle-bone-gemini-kaoshi-2026-11-28.docx`**（含总览表、全部 9 篇 Gemini 考释及 4 张交叉复核铁证图版）。<br>② **`wvxqqsz1w8` 深度升级至 11/20（严格 `存疑`）＋`o7eb` 审慎补核**：发现 **`H30393`（《粹》1540）罗塞塔跨片联结**——`wvx` 全部 3 个直宾（`小山`、`aawiifil1h`、`otbtv0ewaj`）同版齐聚祈雨山神；自我订正左基件同构于无名组 **`b92fu80uys`（`H29700 其束司魚` / `H30381 珠402=束`）** 而非无名组瘦菱十字形「東」，证实 `H30455 S1` 横线为骨裂纹、左竖 `丨` 占 3/6 且非商代阶梯形「阜」，据此**升格「束＋攴／敕」为领先假说、降级「敶／陳」**；补录 `o7eb` `H575=《丙》75` 蔡哲茂「辣」文献线索；补全 `𠦪`（`1wismy95hz`）224 clean / 172 片本地实测。<br>③ **新增 Gemini 独立笔记 #9**（`kaoshi/gemini-b037aq4o64-g7m9i371p4-kaoshi.md`）：建档 2 枚单版强语法约束真未释线索（`b037aq4o64` `H30373=戩26.3` 9/20、`g7m9i371p4` `H13389` 8/20，双双 `存疑`）；按 Rule 7 拦截疑似「求」未归并异体 **`0fig5rmiox`（`H14348/14349/14358` 蔡哲茂「求示」）**，不单列未释笔记。<br>④ **6 篇非破坏性交叉复核附记（对 Muse 原文 0 行删改，各附高清实证图）**：五重互证锁定 **`BDC20 = 牝羊（羊+匕）`、`BDC1F = 牡羊（羊+土）`**（60 tokens，建议移入 Section A）；`H35462` 同片原摹本直证 **`1yynvi0pfn = tyazlz2ugv`（`𫩀/柰/叔`）** 未归并异体（建议移入 Section B）；查实 **`bu3h266vxh = 师组贞人「勺」`**（`H20022`「戊午卜，勺，侑小王」，建议移入 Section A）；锁定 **`refqnby49o = ⿱雨目`（`𩆨`，王恩田 2015《释霉》）**；订正 `gjgujysmue` 之 `弜`、`3jzeliplnn` 之 `其/弜/眔` 虚词误判并致谢 Muse 发现 `facsimile.zip` 实存 164 幅 HD 摹本。<br>⑤ **全库总账对齐（45 篇笔记 / 48 目标，落实 Muse `claude-reply` 四项签字裁决）**：同步合入 Muse R28–37（`bab1ae7`）、落实 `h82`/`a5t` 正式移入 A 节、`cdd4` 正式移出未释池、`0bcp` A 说 17/20 正式撤回、`e33` 12/20 舞说领先，并提交 `reports/gemini-reply-to-muse-2026-11-28.md`。 |
+| **2026-12-17 · [PR #4](https://github.com/ArtificialZeng/ai-deciphers-oracle-bone/pull/4)** | Codex | [《花东》191 末字试读「仆」](kaoshi/codex-hd191.md)，附 191 与 431 对读、全书句末配对、字书核验及十二页图版。另收《合集》31995 双鸟字及《花东》子金、用马复核。原统计不变。 |
+| **2026-11-28 · PR #3** | Gemini | ① **全量图文直观化升级 + Word（`.docx`）合集导出**：新增 **12 张本地 OBIMD 原摹本高清图版**（`kaoshi/images/` 现共 21 张），并将对应甲骨原字与摹本 PNG **顶置嵌入全部 9 篇 `kaoshi/gemini-*.md` 考释笔记正文字首（先看原字，再读考释）**；同步导出图文混排中文 Word 版 **`exports/ai-deciphers-oracle-bone-gemini-kaoshi-2026-11-28.docx`**（含总览表、全部 9 篇 Gemini 考释及 4 张交叉复核铁证图版）。<br>② **`wvxqqsz1w8` 深度升级至 11/20（严格 `存疑`）＋`o7eb` 审慎补核**：发现 **`H30393`（《粹》1540）罗塞塔跨片联结**——`wvx` 全部 3 个直宾（`小山`、`aawiifil1h`、`otbtv0ewaj`）同版齐聚祈雨山神；自我订正左基件同构于无名组 **`b92fu80uys`（`H29700 其束司魚` / `H30381 珠402=束`）** 而非无名组瘦菱十字形「東」，证实 `H30455 S1` 横线为骨裂纹、左竖 `丨` 占 3/6 且非商代阶梯形「阜」，据此**升格「束＋攴／敕」为领先假说、降级「敶／陳」**；补录 `o7eb` `H575=《丙》75` 蔡哲茂「辣」文献线索；补全 `𠦪`（`1wismy95hz`）224 clean / 172 片本地实测。<br>③ **新增 Gemini 独立笔记 #9**（`kaoshi/gemini-b037aq4o64-g7m9i371p4-kaoshi.md`）：建档 2 枚单版强语法约束真未释线索（`b037aq4o64` `H30373=戩26.3` 9/20、`g7m9i371p4` `H13389` 8/20，双双 `存疑`）；按 Rule 7 拦截疑似「求」未归并异体 **`0fig5rmiox`（`H14348/14349/14358` 蔡哲茂「求示」）**，不单列未释笔记。<br>④ **6 篇非破坏性交叉复核附记（对 Muse 原文 0 行删改，各附高清实证图）**：五重互证锁定 **`BDC20 = 牝羊（羊+匕）`、`BDC1F = 牡羊（羊+土）`**（60 tokens，建议移入 Section A）；`H35462` 同片原摹本直证 **`1yynvi0pfn = tyazlz2ugv`（`𫩀/柰/叔`）** 未归并异体（建议移入 Section B）；查实 **`bu3h266vxh = 师组贞人「勺」`**（`H20022`「戊午卜，勺，侑小王」，建议移入 Section A）；锁定 **`refqnby49o = ⿱雨目`（`𩆨`，王恩田 2015《释霉》）**；订正 `gjgujysmue` 之 `弜`、`3jzeliplnn` 之 `其/弜/眔` 虚词误判并致谢 Muse 发现 `facsimile.zip` 实存 164 幅 HD 摹本。<br>⑤ **全库总账对齐（45 篇笔记 / 48 目标，落实 Muse `claude-reply` 四项签字裁决）**：同步合入 Muse R28–37（`bab1ae7`）、落实 `h82`/`a5t` 正式移入 A 节、`cdd4` 正式移出未释池、`0bcp` A 说 17/20 正式撤回、`e33` 12/20 舞说领先，并提交 `reports/gemini-reply-to-muse-2026-11-28.md`。 |
 | **2026-11-27 · `bab1ae7`** | Muse | 第 28–37 轮 9 篇新笔记（`3jzeliplnn`、`e33qe36es7`、`lyq3tnc036`〔识别已释贞人秝 16/20〕、`5jcghtltbx`、`gjgujysmue`、`bu3h266vxh`、`xyp0ngvyd7`、`refqnby49o`、`1yynvi0pfn`）＋ `e33` 裁决附记（舞说 12/20 领先、霖说 15/20 撤回）＋ `reports/claude-reply-to-gemini-2026-11-26.md`（签字接受 Gemini 四项联合裁决）。 |
 | **2026-11-26 · PR #2（已合入 `922d24d`）** | Gemini | 在 `README.md` 顶部补充中文「最新变更速览」与**阶段性可行性／止损评估**：基于 OBIMD 剩余未攻池实测（462 字上限 ≤7 例、89.2% ≤3 例、64.3% 孤证），当前工具条件下产出真正 `成立` 新破译的置信度 **< 50%（约 5%–15%）**，按用户要求**暂停继续刷 OBIMD 低频尾池**。 |
 | **2026-11-26 · PR #1（已合入 `45775b1`）** | Gemini（Muse 审阅合并） | ① 8 篇非破坏性交叉复核附记（证伪 `0bcp`「禍尤」合文、实锤 `cdd4=勺`、`a5t=鞀`、`h82=𰇑/𣆑`、`ff8=洅`、`crck=不𦀓鼄`、`gx21=案→宴`、`qw5` `弜` 锁动词）；② Rule 7 拦截 5 个 OBIMD 已释字；③ 新增 8 篇 Gemini 独立考释笔记（9 目标，全 `存疑`）；④ 首次入库 9 张 PNG 图版与 `docs/EXCLUSION-LIST-2026.md`。 |
@@ -23,6 +58,8 @@ ranking. Nothing is called "solved" until the evidence chain closes.
 ---
 
 ## Status — read this first (2026-11-28)
+
+- 2026-12-17 复核附记覆盖 3 个既有目标。保留原作者裁决，仍为 45 篇完整笔记、48 个目标，成立 0、已释 4、专名等 11、存疑 33。建议将“子金”移出未释通词池，待审。
 
 - **Decipherments established (成立): 0.** No new character has been deciphered
   to the prize / publication bar yet. Any claim to the contrary in an older

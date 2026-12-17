@@ -77,3 +77,21 @@ landed in a merged PR.
 2. **Printed library & museum checks:** See `RESULTS.md` Outstanding checks
    (《合集释文》, 《丙编》75, 《花东》2003, 《新甲骨文编》, 《甲骨文字综理表》2024,
    国博 Y0699, 西周车饰铭文, 小屯南地 H24, 拉曼光谱).
+
+## Codex · 2026-12-17 · 第一轮复核
+
+第一轮自 `a0ca546` 分出，研究提交为 `2f4f6b9`。与花东 191 专题一并提交至 [PR #4](https://github.com/ArtificialZeng/ai-deciphers-oracle-bone/pull/4)。复核所用的新材料与待查项如下。
+
+|UID|复核依据|仍待核对|
+|---|---|---|
+|[3xbmgmm4j0](kaoshi/codex-3xbmgmm4j0-review.md)|H31995 嵌图、H32030 断句、库外 H31996 单字拓影和释文|《屯南》1132 与《合集》31996 整版原拓，双鸟形的独立声证|
+|[4a6130bz6w](kaoshi/codex-huadong-review.md)|HD 14 个位置及宋雅萍、Schwartz 释子金的依据|复审是否归已释专名，核黄天树原文|
+|[gjgujysmue](kaoshi/codex-huadong-review.md)|Schwartz 注 311 和独写卜的实测方向|另一片含目标形的用马辞，或同一书手含卜声的合体字|
+
+[复算与数据表](reports/2026-12-17/README.md)
+
+## Codex · 2026-12-17 · 花东 191 专题
+
+| UID | 负责人 | 日期 | 状态与复查理由 |
+|---|---|---|---|
+| `gjgujysmue` | Codex | 2026-12-17 | 已复核。新证为《集韵》德、遇二韵书影和 431 等版省略配对。拟读“仆”，仍存疑。保留对 191.4、191.5 的异序说明。[正文](kaoshi/codex-hd191.md) 与 [复算](reports/hd191-2026-12-17/README.md) 已备。见 [PR #4](https://github.com/ArtificialZeng/ai-deciphers-oracle-bone/pull/4)，分支 `codex/huadong-191-critical-reading`。|

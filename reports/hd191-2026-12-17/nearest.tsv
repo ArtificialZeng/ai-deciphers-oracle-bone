@@ -1,0 +1,7 @@
+sentence	depth	length	degrees	tight	base	wide	shift_min	shift_max	plate	group	index0	max_normalized_diff
+S2	0.463	0.4175	30.0022	0	18	41	4	29	HD494	S3	1	0.506
+S3	0.4125	0.4617	33.8993	0	6	16	1	10	HD103	S1	2	0.587
+S4	0.506	0.4491	28.8716	2	9	43	4	23	HD34	S2	2	0.183
+S5	0.3763	0.3971	28.1996	1	7	24	5	14	HD401	S1	1	0.415
+S6	0.5283	0.3798	32.6838	0	6	23	2	8	HD115	S1	2	0.506
+S7	0.5348	0.3827	36.1731	0	2	14	0	6	HD124	S8	1	0.749

@@ -15,6 +15,22 @@ total; read the note. **成立: 0.**
 
 ---
 
+## 2026-12-17　花东 191 专题复核，待审
+
+[gjgujysmue 单字考释](kaoshi/codex-hd191.md)　·　[图版 PDF](output/pdf/huadong-191.pdf)　·　[复算及差异说明](reports/hd191-2026-12-17/README.md)
+
+6 例 / 1 片，仍列存疑。复核意见取“騩不〔仆〕”，马失足仆倒。新增同版省略与全书句末对比、枝长和倾角复算、《集韵》两读原图。431 的“其死”省主语已有钱唯真前说。仆与赴有声系联系，不能以音决义，亦未取得第二片同形。此为原条目补证，不改原作者分数与统计。
+
+## 2026-12-17　Codex 分支复核，待审
+
+本次均为复核附记。原表与票数未改，三项均无首释主张。[复算说明与明细](reports/2026-12-17/README.md) · [可离线查看的图版](exports/cheng-2026-12-17.html)
+
+|标识|例 / 片|本次建议|核验要点|
+|---|---|---|---|
+|[3xbmgmm4j0](kaoshi/codex-3xbmgmm4j0-review.md)|5 / 3|存疑，13/20，双鸟形试读爯，义近举众|H32030 的断句由 H33033、H33241 参验。另有库外 H31996 正“爯眾”。于省吾、朱凤瀚等已有相关解释|
+|[4a6130bz6w](kaoshi/codex-huadong-review.md)|14 / 10|建议放弃作为新通词，移出未释池|对应已刊人名子金。HD218、379、492 和库外 HD55、247 对读|
+|[gjgujysmue](kaoshi/codex-huadong-review.md)|6 / 1|存疑，精确读法未定|HD191 对照独写卜 526 处。辨析躓、赴及仆倒的可能|
+
 ## A. Already deciphered, removed from the attack list (4)
 
 | Target | Tokens | Verdict & adjudication record | Note |
