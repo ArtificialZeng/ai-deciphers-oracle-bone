@@ -89,3 +89,9 @@ landed in a merged PR.
 |[gjgujysmue](kaoshi/codex-huadong-review.md)|Schwartz 注 311 和独写卜的实测方向|另一片含目标形的用马辞，或同一书手含卜声的合体字|
 
 [复算与数据表](reports/2026-12-17/README.md)
+
+## Codex · 2026-12-17 · 花东 191 专题
+
+| UID | 负责人 | 日期 | 状态与复查理由 |
+|---|---|---|---|
+| `gjgujysmue` | Codex | 2026-12-17 | 已复核。新证为《集韵》德、遇二韵书影和 431 等版省略配对。拟读“仆”，仍存疑。保留对 191.4、191.5 的异序说明。[正文](kaoshi/codex-hd191.md) 与 [复算](reports/hd191-2026-12-17/README.md) 已备。本地分支 `codex/huadong-191-critical-reading`，以 Git bundle 交付，未推送。|

@@ -5,6 +5,14 @@ scholarly 考释 (kaoshi) for every character attacked. Work starts from the
 simplest / highest-frequency undeciphered graphs and works down the frequency
 ranking. Nothing is called "solved" until the evidence chain closes.
 
+## 2026-12-17　花东 191 单字专题
+
+**戊卜，其日用，騩不〔仆〕？**　拟译为白天用马，浅黑马不会失足跌倒吧。六例在同一版。本文以 196 的用马条件、431 的省略句及全书的句末配对论证，复核“䟔”和“仆”的字书关系。Schwartz 早有躓读，陈年福、谢晓娜已写䟔读赴，故不作首释声明。
+
+[完整考释](kaoshi/codex-hd191.md) · [十二页 PDF](output/pdf/huadong-191.pdf) · [离线放大图与附表](exports/hd191-2026-12-17.html) · [前说与核查出处](reports/hd191-2026-12-17/sources.md) · [复算](reports/hd191-2026-12-17/README.md)
+
+本地复核附记，沿用原条目 **存疑**。原统计 45 篇、48 个目标不变，成立 0、已释 4、放弃 11、存疑 33。
+
 ## 2026-12-17　Codex 复核附记（本地分支）
 
 **《合集》31995 试读“己丑卜，其爯眾，告于父丁一牛？”**　双鸟字在这里可能表示动员众人。对照《合集》32030 的断句及子库外 31996 的“爯眾”，仍判 **存疑**。聚集、举众的解释已有前说，不能列为首释。

@@ -62,3 +62,7 @@ Schwartz 指出独写“卜”往往朝甲中缝，Z 上部的支笔则跟随手
 **能排除的只是直接套用独写“卜”的方向规则。** 声符嵌进合体字时也可能随其他构件翻转。即使方向不合，也无法直接认定该笔必是斤、斦或任何其他特定部件。要改变结论，最有用的是找到另一片用马辞保留目的地、伤情或同辞换字，或找到同一书手明确可辨的含卜声合体字。
 
 图版及数据据 [KLOBIP / OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD)，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 裁切、缩放、标注。Schwartz 所引均出自 [The Oracle Bone Inscriptions from Huayuanzhuang East](https://doi.org/10.1515/9781501505294)。
+
+### 后续单字复核 · 2026-12-17
+
+[花东 191 完整考释](codex-hd191.md)单独复核本节 Z。补查 431 等版省略、两条《集韵》书影以及同坑卜形支笔的定量对照后，本文作者采用“仆”为拟读，原字构形仍待确认。前述初查记录保留备核。
